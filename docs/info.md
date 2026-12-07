@@ -9,7 +9,8 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Hopefully this adds 2 two bit numbers on lines 1-2 and 3-4, amoung other things.
+Slow oscilator for eyes on line 0
 
 ## How to test
 
