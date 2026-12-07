@@ -14,7 +14,11 @@ Slow oscilator for eyes on line 0
 
 ## How to test
 
-Explain how to use your project
+8 switches on line 0-7
+0: High for oscilator, low to off
+in12: num 1
+in34: num 2
+out123: 001 = 4 
 
 ## External hardware
 
